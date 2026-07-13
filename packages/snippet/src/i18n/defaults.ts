@@ -37,6 +37,7 @@ export const DEFAULT_TRANSLATIONS: Required<Translations> = {
   seeMoreResults: 'See more results',
 
   // Modal-only
+  recentResults: 'Recent',
   navigateHint: 'Navigate',
   selectHint: 'Select',
   closeHint: 'Close',

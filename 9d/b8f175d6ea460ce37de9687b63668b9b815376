@@ -1,0 +1,25 @@
+packages/snippet/src/components/search-bar-snippet.ts
+  s_f55f41f917c4e3::t_ebdd978f19a219 47,255,275-278,317-318,367-368,374,378-379,386-391,396-398,408,599-603,616-621,645,665,685
+packages/snippet/src/components/search-modal-snippet.ts
+  s_f55f41f917c4e3::t_43c6a12ec107cd 331-333,490-491,537-538,544,548-549,556-561,566-568,587,869,910,914-920,929-934,961,987,1138-1140
+packages/snippet/src/styles/modal.ts
+  s_f55f41f917c4e3::t_8608532a87d40f 84-102
+packages/snippet/src/styles/search.ts
+  s_f55f41f917c4e3::t_e8a44b27b15bd1 81,85-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "9db8f175d6ea460ce37de9687b63668b9b815376",
+  "prompts": {},
+  "sessions": {
+    "s_f55f41f917c4e3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_048089320ffeI7hfgXeO91GD5p",
+        "model": "gpt-5.6"
+      },
+      "human_author": "ttmx <git@tteles.dev>"
+    }
+  }
+}

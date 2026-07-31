@@ -14,6 +14,10 @@ const SPANISH_TRANSLATIONS: Translations = {
   emptyStateDescription: 'Escribe una consulta para ver resultados',
   noResultsTitle: 'Sin resultados',
   noResultsDescription: 'No hay resultados para "{query}"',
+  favoriteResults: 'Favoritos',
+  recentResults: 'Recientes',
+  addFavorite: 'Añadir a favoritos',
+  removeFavorite: 'Quitar de favoritos',
 };
 
 function App() {
@@ -44,7 +48,7 @@ function App() {
       <search-modal-snippet
         apiUrl="http://localhost:8787"
         ref={searchModalRef}
-        translations={JSON.stringify({ placeholder: 'Busca documentación...' })}
+        translations={JSON.stringify(SPANISH_TRANSLATIONS)}
       />
     </>
   );

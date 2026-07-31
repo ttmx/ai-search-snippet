@@ -14,6 +14,10 @@ const spanishTranslations: Translations = {
   emptyStateDescription: 'Escribe una consulta para ver resultados',
   noResultsTitle: 'Sin resultados',
   noResultsDescription: 'No hay resultados para "{query}"',
+  favoriteResults: 'Favoritos',
+  recentResults: 'Recientes',
+  addFavorite: 'Añadir a favoritos',
+  removeFavorite: 'Quitar de favoritos',
 };
 </script>
 
@@ -35,7 +39,11 @@ const spanishTranslations: Translations = {
   <br />
   <button @click="modalSearch.open()">Show Modal Search (CMD+K)</button>
 
-  <search-modal-snippet api-url="http://localhost:8787" ref="modalSearch" />
+  <search-modal-snippet
+    api-url="http://localhost:8787"
+    ref="modalSearch"
+    :translations="spanishTranslations"
+  />
 </template>
 
 <style scoped>

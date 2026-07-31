@@ -1,0 +1,23 @@
+apps/demo-react/src/App.tsx
+  s_f55f41f917c4e3::t_875e98fd1ad166 17-20,51
+apps/demo-vue/src/App.vue
+  s_f55f41f917c4e3::t_146809aeb9f537 17-20,42-46
+apps/workers/src/data/reference.ts
+  s_f55f41f917c4e3::t_822f679f155c57 708-711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "b8212481066d351207c9fade66e4e22a61ce8627",
+  "prompts": {},
+  "sessions": {
+    "s_f55f41f917c4e3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_048089320ffeI7hfgXeO91GD5p",
+        "model": "gpt-5.6"
+      },
+      "human_author": "ttmx <git@tteles.dev>"
+    }
+  }
+}
